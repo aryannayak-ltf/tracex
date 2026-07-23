@@ -1,4 +1,6 @@
 package com.audit.auditframework.dto;
+import java.math.BigDecimal;
+
 import lombok.Builder;
 import lombok.Data;
 
@@ -17,5 +19,7 @@ public class UserResponse {
     private String bankName;
 
     private String upiId;
+
+    private BigDecimal balance;
 
 }

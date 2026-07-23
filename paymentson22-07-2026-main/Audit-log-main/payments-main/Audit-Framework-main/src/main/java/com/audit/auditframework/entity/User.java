@@ -2,6 +2,8 @@ package com.audit.auditframework.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
+
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 @Entity
@@ -42,4 +44,7 @@ private Boolean active;
 private LocalDateTime createdAt;
 
 private LocalDateTime updatedAt;
+
+@Column(name = "balance", precision = 15, scale = 2)
+private BigDecimal balance = BigDecimal.ZERO; // Default to 0.00
 }
